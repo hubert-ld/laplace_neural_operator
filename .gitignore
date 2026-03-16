@@ -1,0 +1,22 @@
+# Ignore the data folder
+data/
+# Ignore the models folder
+models/
+
+# Ignore log files
+**/*.log
+
+# Ignore Jupyter Notebook checkpoints
+**/.ipynb_checkpoints/
+
+# Ignore Python bytecode files
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+
+# Ignore executable files
+**/*.exe
+**/*.dll
+**/*.so
+**/*.dylib
